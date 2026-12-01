@@ -18,13 +18,31 @@
         "feedbackType": "RECOVERY_BODY_BATTERY_NOT_INCREASE",
         "shortFeedback": "RESTFUL_PERIOD",
         "timezoneOffset": 32400000
+      },
+      {
+        "bodyBatteryImpact": 2,
+        "durationInMilliseconds": 1680000,
+        "eventStartTimeGmt": "2026-11-30T02:22:40.0",
+        "eventType": "RECOVERY",
+        "feedbackType": "RECOVERY_BODY_BATTERY_INCREASE",
+        "shortFeedback": "BODY_BATTERY_RECHARGE",
+        "timezoneOffset": 32400000
+      },
+      {
+        "bodyBatteryImpact": 0,
+        "durationInMilliseconds": 4440000,
+        "eventStartTimeGmt": "2026-11-30T06:33:50.0",
+        "eventType": "RECOVERY",
+        "feedbackType": "RECOVERY_LONG_BODY_BATTERY_NOT_INCREASE",
+        "shortFeedback": "LONG_RESTFUL_PERIOD",
+        "timezoneOffset": 32400000
       }
     ],
     "bodyBatteryDynamicFeedbackEvent": {
-      "bodyBatteryLevel": "LOW",
-      "eventTimestampGmt": "2026-11-30T02:48:58.0",
-      "feedbackLongType": "DAY_RECOVERING_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW",
-      "feedbackShortType": "DAY_RECOVERING_AND_INACTIVE"
+      "bodyBatteryLevel": "HIGH",
+      "eventTimestampGmt": "2026-11-30T12:00:09.0",
+      "feedbackLongType": "SLEEP_PREPARATION_RECOVERING_AND_INACTIVE",
+      "feedbackShortType": "SLEEP_PREPARATION_RECOVERING_AND_INACTIVE"
     },
     "bodyBatteryValueDescriptorDTOList": [
       {
@@ -42,14 +60,6 @@
         5
       ],
       [
-        1795978260000,
-        21
-      ],
-      [
-        1795978620000,
-        21
-      ],
-      [
         1795991940000,
         42
       ],
@@ -58,21 +68,29 @@
         43
       ],
       [
-        1796004720000,
-        40
+        1796018040000,
+        37
+      ],
+      [
+        1796035320000,
+        33
+      ],
+      [
+        1796050620000,
+        57
       ]
     ],
-    "charged": 40,
+    "charged": 64,
     "date": "2026-11-30",
-    "drained": 3,
+    "drained": 12,
     "endOfDayBodyBatteryDynamicFeedbackEvent": {
       "bodyBatteryLevel": "HIGH",
       "eventTimestampGmt": "2026-11-29T19:31:30.0",
       "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE",
       "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE"
     },
-    "endTimestampGMT": "2026-11-30T02:49:00.0",
-    "endTimestampLocal": "2026-11-30T11:49:00.0",
+    "endTimestampGMT": "2026-11-30T15:00:00.0",
+    "endTimestampLocal": "2026-12-01T00:00:00.0",
     "startTimestampGMT": "2026-11-29T15:00:00.0",
     "startTimestampLocal": "2026-11-30T00:00:00.0"
   }
