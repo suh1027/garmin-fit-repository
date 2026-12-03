@@ -1,38 +1,70 @@
 [
   {
-    "bodyBatteryValueDescriptorDTOList": null,
+    "bodyBatteryActivityEvent": [
+      {
+        "bodyBatteryImpact": 52,
+        "durationInMilliseconds": 27300000,
+        "eventStartTimeGmt": "2026-12-02T14:46:25.0",
+        "eventType": "SLEEP",
+        "feedbackType": "NONE",
+        "shortFeedback": "NONE",
+        "timezoneOffset": 32400000
+      }
+    ],
+    "bodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "MODERATE",
+      "eventTimestampGmt": "2026-12-02T23:33:20.0",
+      "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_SLEEP_DURATION",
+      "feedbackShortType": null
+    },
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 0,
+        "bodyBatteryValueDescriptorKey": "timestamp"
+      },
+      {
+        "bodyBatteryValueDescriptorIndex": 1,
+        "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+      }
+    ],
     "bodyBatteryValuesArray": [
       [
-        1796256000001,
-        null
+        1796223600000,
+        17
       ],
       [
-        1796256000002,
-        null
+        1796233860000,
+        38
       ],
       [
-        1796256000003,
-        null
+        1796234040000,
+        38
       ],
       [
-        1796256000004,
-        null
+        1796243940000,
+        60
       ],
       [
-        1796256000005,
-        null
+        1796244480000,
+        60
       ],
       [
-        1796256000006,
-        null
+        1796251320000,
+        69
       ]
     ],
-    "charged": null,
+    "charged": 53,
     "date": "2026-12-03",
-    "drained": null,
-    "endTimestampGMT": null,
-    "endTimestampLocal": null,
-    "startTimestampGMT": null,
-    "startTimestampLocal": null
+    "drained": 3,
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "HIGH",
+      "eventTimestampGmt": "2026-12-02T16:35:40.0",
+      "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_INTENSIVE_EXERCISE",
+      "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_INTENSIVE_EXERCISE"
+    },
+    "endTimestampGMT": "2026-12-02T23:35:00.0",
+    "endTimestampLocal": "2026-12-03T08:35:00.0",
+    "startTimestampGMT": "2026-12-02T15:00:00.0",
+    "startTimestampLocal": "2026-12-03T00:00:00.0"
   }
 ]

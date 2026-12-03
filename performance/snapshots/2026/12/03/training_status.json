@@ -1,7 +1,107 @@
 {
   "heatAltitudeAcclimationDTO": null,
-  "mostRecentTrainingLoadBalance": null,
-  "mostRecentTrainingStatus": null,
-  "mostRecentVO2Max": null,
+  "mostRecentTrainingLoadBalance": {
+    "metricsTrainingLoadBalanceDTOMap": {
+      "3463922297": {
+        "calendarDate": "2026-12-03",
+        "deviceId": 3463922297,
+        "monthlyLoadAerobicHigh": 683.6084,
+        "monthlyLoadAerobicHighTargetMax": 1305,
+        "monthlyLoadAerobicHighTargetMin": 652,
+        "monthlyLoadAerobicLow": 912.37915,
+        "monthlyLoadAerobicLowTargetMax": 1196,
+        "monthlyLoadAerobicLowTargetMin": 544,
+        "monthlyLoadAnaerobic": 182.56664,
+        "monthlyLoadAnaerobicTargetMax": 652,
+        "monthlyLoadAnaerobicTargetMin": 217,
+        "primaryTrainingDevice": true,
+        "trainingBalanceFeedbackPhrase": "ANAEROBIC_SHORTAGE"
+      }
+    },
+    "recordedDevices": [
+      {
+        "category": 0,
+        "deviceId": 3463922297,
+        "deviceName": "Forerunner 965",
+        "imageURL": "https://res.garmin.com/en/products/010-02809-70/v/c1_01_md.png"
+      }
+    ],
+    "userId": 103903466
+  },
+  "mostRecentTrainingStatus": {
+    "lastPrimarySyncDate": "2026-12-03",
+    "latestTrainingStatusData": {
+      "3463922297": {
+        "acuteTrainingLoadDTO": {
+          "acwrPercent": 47,
+          "acwrStatus": "OPTIMAL",
+          "acwrStatusFeedback": "FEEDBACK_2",
+          "dailyAcuteChronicWorkloadRatio": 1.1,
+          "dailyTrainingLoadAcute": 530,
+          "dailyTrainingLoadChronic": 453,
+          "maxTrainingLoadChronic": 679.5,
+          "minTrainingLoadChronic": 362.40000000000003
+        },
+        "calendarDate": "2026-12-03",
+        "deviceId": 3463922297,
+        "fitnessTrend": 1,
+        "fitnessTrendSport": "RUNNING",
+        "loadLevelTrend": null,
+        "loadTunnelMax": null,
+        "loadTunnelMin": null,
+        "primaryTrainingDevice": true,
+        "sinceDate": "2026-12-01",
+        "sport": "RUNNING",
+        "subSport": "GENERIC",
+        "timestamp": 1796250135000,
+        "trainingPaused": false,
+        "trainingStatus": 8,
+        "trainingStatusFeedbackPhrase": "STRAINED_1",
+        "weeklyTrainingLoad": null
+      }
+    },
+    "recordedDevices": [
+      {
+        "category": 0,
+        "deviceId": 3463922297,
+        "deviceName": "Forerunner 965",
+        "imageURL": "https://res.garmin.com/en/products/010-02809-70/v/c1_01_md.png"
+      }
+    ],
+    "showSelector": false,
+    "userId": 103903466
+  },
+  "mostRecentVO2Max": {
+    "cycling": null,
+    "generic": {
+      "calendarDate": "2026-12-01",
+      "fitnessAge": null,
+      "fitnessAgeDescription": null,
+      "maxMetCategory": 0,
+      "sport": "RUNNING",
+      "subSport": "GENERIC",
+      "vo2MaxPreciseValue": 58.3,
+      "vo2MaxValue": 58.0
+    },
+    "heatAltitudeAcclimation": {
+      "acclimationPercentage": 0,
+      "altitudeAcclimation": 0,
+      "altitudeAcclimationDate": "2026-12-02",
+      "altitudeAcclimationLocalTimestamp": "2026-12-03T00:02:55.0",
+      "altitudeTrend": null,
+      "calendarDate": "2026-12-03",
+      "currentAltitude": 0,
+      "heatAcclimationDate": "2026-12-02",
+      "heatAcclimationPercentage": 0,
+      "heatTrend": null,
+      "previousAcclimationPercentage": 0,
+      "previousAltitude": 0,
+      "previousAltitudeAcclimation": 0,
+      "previousAltitudeAcclimationDate": "2026-12-02",
+      "previousHeatAcclimationDate": "2026-12-02",
+      "previousHeatAcclimationPercentage": 0
+    },
+    "userId": 103903466
+  },
   "userId": 103903466
 }
