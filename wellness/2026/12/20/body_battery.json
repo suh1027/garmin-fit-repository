@@ -1,10 +1,30 @@
 [
   {
+    "bodyBatteryActivityEvent": [
+      {
+        "bodyBatteryImpact": 22,
+        "durationInMilliseconds": 24660000,
+        "eventStartTimeGmt": "2026-12-19T17:08:22.0",
+        "eventType": "SLEEP",
+        "feedbackType": "NONE",
+        "shortFeedback": "NONE",
+        "timezoneOffset": 32400000
+      },
+      {
+        "bodyBatteryImpact": 2,
+        "durationInMilliseconds": 3900000,
+        "eventStartTimeGmt": "2026-12-20T01:00:27.0",
+        "eventType": "NAP",
+        "feedbackType": "NAP_RECOVERING_BODY_BATTERY_INCREASE",
+        "shortFeedback": "RESTFUL_NAP",
+        "timezoneOffset": 32400000
+      }
+    ],
     "bodyBatteryDynamicFeedbackEvent": {
-      "bodyBatteryLevel": "VERY_LOW",
-      "eventTimestampGmt": "2026-12-19T20:00:49.0",
-      "feedbackLongType": "EARLY_MORNING_NO_DATA",
-      "feedbackShortType": null
+      "bodyBatteryLevel": "LOW",
+      "eventTimestampGmt": "2026-12-20T03:59:44.0",
+      "feedbackLongType": "DAY_RECOVERING_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW",
+      "feedbackShortType": "DAY_RECOVERING_AND_INACTIVE"
     },
     "bodyBatteryValueDescriptorDTOList": [
       {
@@ -22,37 +42,37 @@
         5
       ],
       [
-        1797692400000,
-        5
+        1797713820000,
+        14
       ],
       [
-        1797701940000,
-        5
+        1797714360000,
+        14
       ],
       [
-        1797711120000,
-        10
+        1797733620000,
+        31
       ],
       [
-        1797711480000,
-        10
+        1797736320000,
+        29
       ],
       [
-        1797720840000,
-        23
+        1797757200000,
+        17
       ]
     ],
-    "charged": 18,
+    "charged": 27,
     "date": "2026-12-20",
-    "drained": 0,
+    "drained": 15,
     "endOfDayBodyBatteryDynamicFeedbackEvent": {
       "bodyBatteryLevel": "LOW",
       "eventTimestampGmt": "2026-12-19T19:54:51.0",
       "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE_AND_BB_LOW",
       "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE"
     },
-    "endTimestampGMT": "2026-12-19T22:57:00.0",
-    "endTimestampLocal": "2026-12-20T07:57:00.0",
+    "endTimestampGMT": "2026-12-20T09:17:00.0",
+    "endTimestampLocal": "2026-12-20T18:17:00.0",
     "startTimestampGMT": "2026-12-19T15:00:00.0",
     "startTimestampLocal": "2026-12-20T00:00:00.0"
   }
