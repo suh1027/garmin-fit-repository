@@ -1,38 +1,59 @@
 [
   {
-    "bodyBatteryValueDescriptorDTOList": null,
+    "bodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "VERY_LOW",
+      "eventTimestampGmt": "2026-12-24T20:00:40.0",
+      "feedbackLongType": "EARLY_MORNING_NO_DATA",
+      "feedbackShortType": null
+    },
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 0,
+        "bodyBatteryValueDescriptorKey": "timestamp"
+      },
+      {
+        "bodyBatteryValueDescriptorIndex": 1,
+        "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+      }
+    ],
     "bodyBatteryValuesArray": [
       [
-        1798156800001,
-        null
+        1798124400000,
+        5
       ],
       [
-        1798156800002,
-        null
+        1798124400000,
+        5
       ],
       [
-        1798156800003,
-        null
+        1798131780000,
+        5
       ],
       [
-        1798156800004,
-        null
+        1798131780000,
+        5
       ],
       [
-        1798156800005,
-        null
+        1798139160000,
+        5
       ],
       [
-        1798156800006,
-        null
+        1798139160000,
+        5
       ]
     ],
-    "charged": null,
+    "charged": 0,
     "date": "2026-12-25",
-    "drained": null,
-    "endTimestampGMT": null,
-    "endTimestampLocal": null,
-    "startTimestampGMT": null,
-    "startTimestampLocal": null
+    "drained": 0,
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "VERY_LOW",
+      "eventTimestampGmt": "2026-12-24T17:56:12.0",
+      "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_INTENSIVE_EXERCISE_AND_BB_LOW",
+      "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_INTENSIVE_EXERCISE"
+    },
+    "endTimestampGMT": "2026-12-24T21:09:00.0",
+    "endTimestampLocal": "2026-12-25T06:09:00.0",
+    "startTimestampGMT": "2026-12-24T15:00:00.0",
+    "startTimestampLocal": "2026-12-25T00:00:00.0"
   }
 ]
