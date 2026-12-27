@@ -1,38 +1,70 @@
 [
   {
-    "bodyBatteryValueDescriptorDTOList": null,
+    "bodyBatteryActivityEvent": [
+      {
+        "bodyBatteryImpact": 19,
+        "durationInMilliseconds": 24780000,
+        "eventStartTimeGmt": "2026-12-26T15:03:01.0",
+        "eventType": "SLEEP",
+        "feedbackType": "NONE",
+        "shortFeedback": "NONE",
+        "timezoneOffset": 32400000
+      }
+    ],
+    "bodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "VERY_LOW",
+      "eventTimestampGmt": "2026-12-26T22:44:06.0",
+      "feedbackLongType": "EARLY_MORNING_VERY_LOW_POOR_RECOVERY_SCORE_LOW_HRV",
+      "feedbackShortType": null
+    },
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 0,
+        "bodyBatteryValueDescriptorKey": "timestamp"
+      },
+      {
+        "bodyBatteryValueDescriptorIndex": 1,
+        "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+      }
+    ],
     "bodyBatteryValuesArray": [
       [
-        1798329600001,
-        null
+        1798297200000,
+        5
       ],
       [
-        1798329600002,
-        null
+        1798306920000,
+        10
       ],
       [
-        1798329600003,
-        null
+        1798307280000,
+        10
       ],
       [
-        1798329600004,
-        null
+        1798317000000,
+        20
       ],
       [
-        1798329600005,
-        null
+        1798317360000,
+        20
       ],
       [
-        1798329600006,
-        null
+        1798321500000,
+        24
       ]
     ],
-    "charged": null,
+    "charged": 20,
     "date": "2026-12-27",
-    "drained": null,
-    "endTimestampGMT": null,
-    "endTimestampLocal": null,
-    "startTimestampGMT": null,
-    "startTimestampLocal": null
+    "drained": 2,
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "MODERATE",
+      "eventTimestampGmt": "2026-12-26T18:54:33.0",
+      "feedbackLongType": "SLEEP_TIME_PASSED_BALANCED_AND_INACTIVE",
+      "feedbackShortType": "SLEEP_TIME_PASSED_BALANCED_AND_INACTIVE"
+    },
+    "endTimestampGMT": "2026-12-26T23:22:00.0",
+    "endTimestampLocal": "2026-12-27T08:22:00.0",
+    "startTimestampGMT": "2026-12-26T15:00:00.0",
+    "startTimestampLocal": "2026-12-27T00:00:00.0"
   }
 ]
