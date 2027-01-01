@@ -1,38 +1,70 @@
 [
   {
-    "bodyBatteryValueDescriptorDTOList": null,
+    "bodyBatteryActivityEvent": [
+      {
+        "bodyBatteryImpact": 25,
+        "durationInMilliseconds": 26580000,
+        "eventStartTimeGmt": "2026-12-31T14:33:59.0",
+        "eventType": "SLEEP",
+        "feedbackType": "NONE",
+        "shortFeedback": "NONE",
+        "timezoneOffset": 32400000
+      }
+    ],
+    "bodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "MODERATE",
+      "eventTimestampGmt": "2026-12-31T20:01:04.0",
+      "feedbackLongType": "EARLY_MORNING_NO_DATA",
+      "feedbackShortType": null
+    },
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 0,
+        "bodyBatteryValueDescriptorKey": "timestamp"
+      },
+      {
+        "bodyBatteryValueDescriptorIndex": 1,
+        "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+      }
+    ],
     "bodyBatteryValuesArray": [
       [
-        1798761600001,
-        null
+        1798729200000,
+        46
       ],
       [
-        1798761600002,
-        null
+        1798737840000,
+        54
       ],
       [
-        1798761600003,
-        null
+        1798738560000,
+        54
       ],
       [
-        1798761600004,
-        null
+        1798747380000,
+        60
       ],
       [
-        1798761600005,
-        null
+        1798747920000,
+        60
       ],
       [
-        1798761600006,
-        null
+        1798753680000,
+        71
       ]
     ],
-    "charged": null,
+    "charged": 25,
     "date": "2027-01-01",
-    "drained": null,
-    "endTimestampGMT": null,
-    "endTimestampLocal": null,
-    "startTimestampGMT": null,
-    "startTimestampLocal": null
+    "drained": 0,
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "HIGH",
+      "eventTimestampGmt": "2026-12-31T16:38:58.0",
+      "feedbackLongType": "SLEEP_TIME_PASSED_BALANCED_AND_INACTIVE",
+      "feedbackShortType": "SLEEP_TIME_PASSED_BALANCED_AND_INACTIVE"
+    },
+    "endTimestampGMT": "2026-12-31T22:43:00.0",
+    "endTimestampLocal": "2027-01-01T07:43:00.0",
+    "startTimestampGMT": "2026-12-31T15:00:00.0",
+    "startTimestampLocal": "2027-01-01T00:00:00.0"
   }
 ]
